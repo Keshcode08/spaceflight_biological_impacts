@@ -1,0 +1,10 @@
+import_ipynb
+matplotlib
+numpy
+pandas
+pybiomart
+pydeseq2
+scikit_learn
+scipy
+seaborn
+typeguard
