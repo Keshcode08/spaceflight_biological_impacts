@@ -27,4 +27,4 @@ The Sample Table metadata can be found in the ".txt" file starting with "s_". Th
 - We evaluated Logistic Regression, Random Forest, and Neural Network using a StratifiedKFold and found optimal parameters using Grid Search for ROC AUC
 - Obtained the top 20 most predictive genes from each model and saved their annotations to the `genes` folder
 
-`filter.py` is imported into the notebooks and contains filtering functions.
+`filters.py` is imported into the notebooks and contains filtering functions.
