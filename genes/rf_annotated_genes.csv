@@ -1,0 +1,21 @@
+gene,importance,symbol,name
+ENSMUSG00000020122,0.03925925925925926,Egfr,epidermal growth factor receptor
+ENSMUSG00000025270,0.019172473867595817,Alas2,"aminolevulinic acid synthase 2, erythroid"
+ENSMUSG00000032058,0.018611199999999998,Ppp2r1b,"protein phosphatase 2, regulatory subunit A, beta"
+ENSMUSG00000032059,0.018611199999999998,Alg9,"ALG9 alpha-1,2-mannosyltransferase"
+ENSMUSG00000045435,0.018527777375358757,Tmem60,transmembrane protein 60
+ENSMUSG00000026150,0.017743902439024392,Mff,mitochondrial fission factor
+ENSMUSG00000029313,0.017050768514205873,Aff1,"AF4/FMR2 family, member 1"
+ENSMUSG00000025940,0.01642471875481584,Tmem70,transmembrane protein 70
+ENSMUSG00000040620,0.015460322495374046,Dhx33,DEAH-box helicase 33
+ENSMUSG00000059013,0.014574240233325661,Sh2d3c,SH2 domain containing 3C
+ENSMUSG00000024713,0.011323544018213958,Pcsk5,proprotein convertase subtilisin/kexin type 5
+ENSMUSG00000028967,0.01090454772613693,Errfi1,ERBB receptor feedback inhibitor 1
+ENSMUSG00000027750,0.01053592508764923,Postn,"periostin, osteoblast specific factor"
+ENSMUSG00000023915,0.010183864620228252,Tnfrsf21,"tumor necrosis factor receptor superfamily, member 21"
+ENSMUSG00000030659,0.01,Nucb2,nucleobindin 2
+ENSMUSG00000033715,0.01,Akr1c14,"aldo-keto reductase family 1, member C14"
+ENSMUSG00000030660,0.01,Pik3c2a,phosphatidylinositol-4-phosphate 3-kinase catalytic subunit type 2 alpha
+ENSMUSG00000063457,0.01,Rps15,ribosomal protein S15
+ENSMUSG00000021610,0.01,Clptm1l,CLPTM1-like
+ENSMUSG00000047497,0.01,Adamts12,ADAM metallopeptidase with thrombospondin type 1 motif 12
